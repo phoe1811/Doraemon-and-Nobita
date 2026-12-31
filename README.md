@@ -7,7 +7,7 @@ It's a project which have cad design of Nobita and Doraemon made by using their 
 
 <img width="219" height="304" alt="Screenshot 2026-12-31 160914" src="https://github.com/user-attachments/assets/3e7f9f3a-2a8a-488d-9f11-aded312ed976" />
 
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/de8bde2d-bc8d-423b-a34d-2753a47df55f" />
+<img width="273" height="188" alt="image" src="https://github.com/user-attachments/assets/e03ae13b-7535-4b2f-88bf-b21744de5bd2" />
 
 
 I love watching Doraemon, so I decided to challenge myself and model him from scratch in Onshape. I worked from a reference image from internet and finished the entire build in one straight session—it was genuinely a lot of fun to put together . There was zero AI usage anywhere in the process; every part was modeled completely by hand. You can inspect the CAD source on Onshape or grab the ready-to-print files on Printables to make your own (~8 cm / 3 in tall in multi-color 1.75 mm PLA costs roughly $3 in filament, or ~₹80–₹170 with purge waste).
